@@ -1,0 +1,5 @@
+# Ignore sensitive keystore files
+*.jks
+*.keystore
+*.base64
+*-info.txt

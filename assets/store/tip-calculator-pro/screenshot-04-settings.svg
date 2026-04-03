@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#FAF7FF"/>
+  <text x="540" y="150" font-family="Arial, sans-serif" font-size="68" font-weight="700" text-anchor="middle" fill="#6A1B9A">Customize how you calculate</text>
+  <text x="540" y="220" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" fill="#7E57C2">Choose currencies, themes, default tip, and rounding options.</text>
+
+  <rect x="120" y="300" width="840" height="1420" rx="48" fill="#FFFFFF" stroke="#EEE3F8" stroke-width="4"/>
+  <rect x="120" y="300" width="840" height="120" rx="48" fill="#F3E5F5"/>
+  <text x="200" y="374" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#6A1B9A">Settings</text>
+
+  <text x="180" y="500" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6A1B9A">Default Tip Percentage</text>
+  <rect x="180" y="550" width="720" height="16" rx="8" fill="#E1BEE7"/>
+  <rect x="180" y="550" width="432" height="16" rx="8" fill="#AB47BC"/>
+  <circle cx="612" cy="558" r="22" fill="#FFFFFF" stroke="#AB47BC" stroke-width="7"/>
+  <text x="840" y="566" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#4A148C">18%</text>
+
+  <text x="180" y="680" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6A1B9A">Currency</text>
+  <rect x="180" y="720" width="720" height="96" rx="24" fill="#FAF7FF" stroke="#E6D7F0" stroke-width="3"/>
+  <text x="220" y="780" font-family="Arial, sans-serif" font-size="32" fill="#1B1F23">Japanese Yen (¥)</text>
+
+  <text x="180" y="920" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6A1B9A">Theme</text>
+  <g font-family="Arial, sans-serif" font-size="30" fill="#1B1F23">
+    <circle cx="214" cy="1006" r="18" fill="#AB47BC"/><circle cx="214" cy="1006" r="8" fill="#FFFFFF"/>
+    <text x="250" y="1016">System</text>
+    <circle cx="214" cy="1072" r="18" fill="#FFFFFF" stroke="#B39DDB" stroke-width="3"/>
+    <text x="250" y="1082">Light</text>
+    <circle cx="214" cy="1138" r="18" fill="#FFFFFF" stroke="#B39DDB" stroke-width="3"/>
+    <text x="250" y="1148">Dark</text>
+  </g>
+
+  <text x="180" y="1260" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#6A1B9A">Rounding</text>
+  <g font-family="Arial, sans-serif" font-size="30" fill="#1B1F23">
+    <circle cx="214" cy="1346" r="18" fill="#FFFFFF" stroke="#B39DDB" stroke-width="3"/>
+    <text x="250" y="1356">No rounding</text>
+    <circle cx="214" cy="1412" r="18" fill="#AB47BC"/><circle cx="214" cy="1412" r="8" fill="#FFFFFF"/>
+    <text x="250" y="1422">Round up</text>
+    <circle cx="214" cy="1478" r="18" fill="#FFFFFF" stroke="#B39DDB" stroke-width="3"/>
+    <text x="250" y="1488">Round down</text>
+    <circle cx="214" cy="1544" r="18" fill="#FFFFFF" stroke="#B39DDB" stroke-width="3"/>
+    <text x="250" y="1554">Round to nearest</text>
+  </g>
+</svg>

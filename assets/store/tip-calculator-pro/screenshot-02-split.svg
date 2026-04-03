@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4FBFC"/>
+      <stop offset="100%" stop-color="#E0F7FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <text x="540" y="150" font-family="Arial, sans-serif" font-size="68" font-weight="700" text-anchor="middle" fill="#0F5C66">Split the bill fairly</text>
+  <text x="540" y="220" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" fill="#46747B">See each person's share for dinner, drinks, and group outings.</text>
+
+  <rect x="120" y="300" width="840" height="1420" rx="48" fill="#FFFFFF" stroke="#D7F0F3" stroke-width="4"/>
+  <rect x="120" y="300" width="840" height="120" rx="48" fill="#B2EBF2"/>
+  <text x="200" y="374" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#0F5C66">Tip Calculator Pro</text>
+
+  <rect x="170" y="480" width="740" height="160" rx="28" fill="#F6FCFD" stroke="#CBECEF" stroke-width="3"/>
+  <text x="210" y="548" font-family="Arial, sans-serif" font-size="32" fill="#46747B">Bill Amount</text>
+  <text x="210" y="602" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#1B1F23">$128.00</text>
+  <text x="760" y="602" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0F5C66">20% tip</text>
+
+  <rect x="170" y="700" width="740" height="250" rx="32" fill="#F6FCFD" stroke="#CBECEF" stroke-width="3"/>
+  <text x="210" y="770" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#1B1F23">Split Bill</text>
+  <circle cx="260" cy="845" r="42" fill="#E0F7FA"/><text x="260" y="857" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#0F5C66">-</text>
+  <text x="540" y="857" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#1B1F23">4 people</text>
+  <circle cx="820" cy="845" r="42" fill="#4DD0E1"/><text x="820" y="858" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#FFFFFF">+</text>
+
+  <rect x="170" y="1010" width="740" height="470" rx="32" fill="#0F5C66"/>
+  <text x="210" y="1090" font-family="Arial, sans-serif" font-size="34" fill="#C7EEF2">Tip Amount</text>
+  <text x="860" y="1090" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="end" fill="#FFFFFF">$25.60</text>
+  <text x="210" y="1185" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">Total</text>
+  <text x="860" y="1185" font-family="Arial, sans-serif" font-size="50" font-weight="700" text-anchor="end" fill="#FFFFFF">$153.60</text>
+  <rect x="210" y="1235" width="650" height="2" fill="#78DCE8"/>
+  <text x="210" y="1325" font-family="Arial, sans-serif" font-size="34" fill="#C7EEF2">Per Person</text>
+  <text x="860" y="1325" font-family="Arial, sans-serif" font-size="62" font-weight="700" text-anchor="end" fill="#FFFFFF">$38.40</text>
+
+  <g transform="translate(210 1390)">
+    <rect x="0" y="0" width="140" height="92" rx="26" fill="#FFFFFF" opacity="0.16"/>
+    <text x="70" y="58" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#FFFFFF">Dinner</text>
+    <rect x="160" y="0" width="140" height="92" rx="26" fill="#FFFFFF" opacity="0.16"/>
+    <text x="230" y="58" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#FFFFFF">Drinks</text>
+    <rect x="320" y="0" width="140" height="92" rx="26" fill="#FFFFFF" opacity="0.16"/>
+    <text x="390" y="58" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#FFFFFF">Lunch</text>
+    <rect x="480" y="0" width="170" height="92" rx="26" fill="#4DD0E1"/>
+    <text x="565" y="58" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#0F5C66">Group trip</text>
+  </g>
+</svg>

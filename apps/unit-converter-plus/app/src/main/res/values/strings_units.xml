@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Length units -->
+    <string name="unit_mm">Millimeter</string>
+    <string name="unit_cm">Centimeter</string>
+    <string name="unit_m">Meter</string>
+    <string name="unit_km">Kilometer</string>
+    <string name="unit_in">Inch</string>
+    <string name="unit_ft">Foot</string>
+    <string name="unit_yd">Yard</string>
+    <string name="unit_mi">Mile</string>
+    <string name="unit_nmi">Nautical Mile</string>
+
+    <!-- Weight units -->
+    <string name="unit_mg">Milligram</string>
+    <string name="unit_g">Gram</string>
+    <string name="unit_kg">Kilogram</string>
+    <string name="unit_t">Metric Ton</string>
+    <string name="unit_oz">Ounce</string>
+    <string name="unit_lb">Pound</string>
+    <string name="unit_st">Stone</string>
+
+    <!-- Temperature units -->
+    <string name="unit_c">Celsius</string>
+    <string name="unit_f">Fahrenheit</string>
+    <string name="unit_k">Kelvin</string>
+
+    <!-- Volume units -->
+    <string name="unit_ml">Milliliter</string>
+    <string name="unit_l">Liter</string>
+    <string name="unit_m3">Cubic Meter</string>
+    <string name="unit_tsp">Teaspoon</string>
+    <string name="unit_tbsp">Tablespoon</string>
+    <string name="unit_fl_oz">Fluid Ounce</string>
+    <string name="unit_cup">Cup</string>
+    <string name="unit_pt">Pint</string>
+    <string name="unit_qt">Quart</string>
+    <string name="unit_gal">Gallon</string>
+
+    <!-- Area units -->
+    <string name="unit_m2">Square Meter</string>
+    <string name="unit_km2">Square Kilometer</string>
+    <string name="unit_sq_ft">Square Foot</string>
+    <string name="unit_sq_yd">Square Yard</string>
+    <string name="unit_ac">Acre</string>
+    <string name="unit_ha">Hectare</string>
+
+    <!-- Speed units -->
+    <string name="unit_mps">Meters per Second</string>
+    <string name="unit_kmh">Kilometers per Hour</string>
+    <string name="unit_mph">Miles per Hour</string>
+    <string name="unit_knots">Knots</string>
+
+    <!-- Time units -->
+    <string name="unit_ms">Millisecond</string>
+    <string name="unit_s">Second</string>
+    <string name="unit_min">Minute</string>
+    <string name="unit_h">Hour</string>
+    <string name="unit_d">Day</string>
+    <string name="unit_wk">Week</string>
+    <string name="unit_mo">Month</string>
+    <string name="unit_yr">Year</string>
+
+    <!-- Data units -->
+    <string name="unit_bit">Bit</string>
+    <string name="unit_byte">Byte</string>
+    <string name="unit_kb">Kilobyte</string>
+    <string name="unit_mb">Megabyte</string>
+    <string name="unit_gb">Gigabyte</string>
+    <string name="unit_tb">Terabyte</string>
+
+    <!-- Pressure units -->
+    <string name="unit_pa">Pascal</string>
+    <string name="unit_kpa">Kilopascal</string>
+    <string name="unit_bar">Bar</string>
+    <string name="unit_psi">PSI</string>
+    <string name="unit_atm">Atmosphere</string>
+
+    <!-- Energy units -->
+    <string name="unit_j">Joule</string>
+    <string name="unit_kj">Kilojoule</string>
+    <string name="unit_cal">Calorie</string>
+    <string name="unit_kcal">Kilocalorie</string>
+    <string name="unit_wh">Watt-hour</string>
+    <string name="unit_kwh">Kilowatt-hour</string>
+
+    <!-- Power units -->
+    <string name="unit_w">Watt</string>
+    <string name="unit_kw">Kilowatt</string>
+    <string name="unit_mw">Megawatt</string>
+    <string name="unit_hp">Horsepower</string>
+
+    <!-- Angle units -->
+    <string name="unit_deg">Degree</string>
+    <string name="unit_rad">Radian</string>
+
+    <!-- Frequency units -->
+    <string name="unit_hz">Hertz</string>
+    <string name="unit_khz">Kilohertz</string>
+    <string name="unit_mhz">Megahertz</string>
+    <string name="unit_ghz">Gigahertz</string>
+
+    <!-- Fuel economy units -->
+    <string name="unit_mpg">MPG (US)</string>
+    <string name="unit_kpl">Kilometers per Liter</string>
+    <string name="unit_l100km">Liters per 100km</string>
+
+    <!-- Currency units (common) -->
+    <string name="currency_usd">US Dollar</string>
+    <string name="currency_eur">Euro</string>
+    <string name="currency_gbp">British Pound</string>
+    <string name="currency_jpy">Japanese Yen</string>
+    <string name="currency_aud">Australian Dollar</string>
+    <string name="currency_cad">Canadian Dollar</string>
+    <string name="currency_chf">Swiss Franc</string>
+    <string name="currency_cny">Chinese Yuan</string>
+    <string name="currency_inr">Indian Rupee</string>
+    <string name="currency_krw">South Korean Won</string>
+</resources>

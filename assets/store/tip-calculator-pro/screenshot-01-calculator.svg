@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5FBF5"/>
+      <stop offset="100%" stop-color="#E8F5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <text x="540" y="150" font-family="Arial, sans-serif" font-size="68" font-weight="700" text-anchor="middle" fill="#1B5E20">Calculate tips instantly</text>
+  <text x="540" y="220" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" fill="#45624A">Enter the bill, pick a tip, and see totals in real time.</text>
+
+  <rect x="120" y="300" width="840" height="1420" rx="48" fill="#FFFFFF" stroke="#DCEEDC" stroke-width="4"/>
+  <rect x="120" y="300" width="840" height="120" rx="48" fill="#C8E6C9"/>
+  <text x="200" y="374" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#1B5E20">Tip Calculator Pro</text>
+
+  <text x="180" y="500" font-family="Arial, sans-serif" font-size="30" fill="#45624A">Bill Amount</text>
+  <rect x="170" y="530" width="740" height="100" rx="24" fill="#F7FBF7" stroke="#B7D8B8" stroke-width="3"/>
+  <text x="210" y="595" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#1B1F23">$52.00</text>
+
+  <text x="180" y="710" font-family="Arial, sans-serif" font-size="30" fill="#45624A">Quick Tip</text>
+  <g font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle">
+    <rect x="170" y="750" width="120" height="72" rx="22" fill="#E8F5E9"/><text x="230" y="797" fill="#2E7D32">10%</text>
+    <rect x="310" y="750" width="120" height="72" rx="22" fill="#E8F5E9"/><text x="370" y="797" fill="#2E7D32">15%</text>
+    <rect x="450" y="750" width="140" height="72" rx="22" fill="#4CAF50"/><text x="520" y="797" fill="#FFFFFF">18%</text>
+    <rect x="610" y="750" width="120" height="72" rx="22" fill="#E8F5E9"/><text x="670" y="797" fill="#2E7D32">20%</text>
+    <rect x="750" y="750" width="120" height="72" rx="22" fill="#E8F5E9"/><text x="810" y="797" fill="#2E7D32">25%</text>
+  </g>
+
+  <text x="180" y="910" font-family="Arial, sans-serif" font-size="30" fill="#45624A">Custom Tip: 18%</text>
+  <rect x="170" y="950" width="740" height="16" rx="8" fill="#CFE8D0"/>
+  <rect x="170" y="950" width="444" height="16" rx="8" fill="#4CAF50"/>
+  <circle cx="614" cy="958" r="24" fill="#FFFFFF" stroke="#4CAF50" stroke-width="8"/>
+
+  <rect x="170" y="1040" width="740" height="190" rx="32" fill="#F7FBF7" stroke="#DCEEDC" stroke-width="3"/>
+  <text x="210" y="1105" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1B1F23">Split Bill</text>
+  <text x="210" y="1175" font-family="Arial, sans-serif" font-size="34" fill="#45624A">1 person</text>
+
+  <rect x="170" y="1280" width="740" height="320" rx="32" fill="#2E7D32"/>
+  <text x="210" y="1360" font-family="Arial, sans-serif" font-size="34" fill="#DDF4DE">Tip Amount</text>
+  <text x="860" y="1360" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="end" fill="#FFFFFF">$9.36</text>
+  <text x="210" y="1450" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">Total</text>
+  <text x="860" y="1450" font-family="Arial, sans-serif" font-size="46" font-weight="700" text-anchor="end" fill="#FFFFFF">$61.36</text>
+  <rect x="210" y="1500" width="650" height="2" fill="#A5D6A7"/>
+  <rect x="210" y="1545" width="280" height="76" rx="24" fill="#FFFFFF" opacity="0.18"/>
+  <text x="350" y="1594" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#FFFFFF">Save to History</text>
+</svg>

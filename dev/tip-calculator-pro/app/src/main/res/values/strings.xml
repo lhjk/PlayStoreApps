@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tip Calculator Pro</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_tipping_guide">Guide</string>
+    <string name="nav_settings">Settings</string>
+</resources>

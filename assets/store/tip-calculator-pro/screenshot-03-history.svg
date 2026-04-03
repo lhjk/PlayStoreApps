@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#F8F9FB"/>
+  <text x="540" y="150" font-family="Arial, sans-serif" font-size="68" font-weight="700" text-anchor="middle" fill="#3F51B5">Keep your recent history</text>
+  <text x="540" y="220" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" fill="#5C6BC0">Save past calculations and review them anytime.</text>
+
+  <rect x="120" y="300" width="840" height="1420" rx="48" fill="#FFFFFF" stroke="#E3E6F8" stroke-width="4"/>
+  <rect x="120" y="300" width="840" height="120" rx="48" fill="#E8EAF6"/>
+  <text x="200" y="374" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#283593">History</text>
+
+  <g transform="translate(170 480)">
+    <rect width="740" height="250" rx="28" fill="#FFFFFF" stroke="#D8DDF6" stroke-width="3"/>
+    <text x="40" y="56" font-family="Arial, sans-serif" font-size="28" fill="#7986CB">Apr 3, 9:12 PM</text>
+    <text x="40" y="118" font-family="Arial, sans-serif" font-size="32" fill="#1B1F23">Bill</text>
+    <text x="680" y="118" font-family="Arial, sans-serif" font-size="32" text-anchor="end" fill="#1B1F23">$42.00</text>
+    <text x="40" y="170" font-family="Arial, sans-serif" font-size="32" fill="#1B1F23">Tip (18%)</text>
+    <text x="680" y="170" font-family="Arial, sans-serif" font-size="32" text-anchor="end" fill="#1B1F23">$7.56</text>
+    <rect x="40" y="192" width="660" height="2" fill="#E3E6F8"/>
+    <text x="40" y="230" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#283593">Total</text>
+    <text x="680" y="230" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="end" fill="#283593">$49.56</text>
+  </g>
+
+  <g transform="translate(170 770)">
+    <rect width="740" height="280" rx="28" fill="#FFFFFF" stroke="#D8DDF6" stroke-width="3"/>
+    <text x="40" y="56" font-family="Arial, sans-serif" font-size="28" fill="#7986CB">Apr 2, 7:48 PM</text>
+    <text x="40" y="118" font-family="Arial, sans-serif" font-size="32" fill="#1B1F23">Bill</text>
+    <text x="680" y="118" font-family="Arial, sans-serif" font-size="32" text-anchor="end" fill="#1B1F23">$96.00</text>
+    <text x="40" y="170" font-family="Arial, sans-serif" font-size="32" fill="#1B1F23">Tip (20%)</text>
+    <text x="680" y="170" font-family="Arial, sans-serif" font-size="32" text-anchor="end" fill="#1B1F23">$19.20</text>
+    <rect x="40" y="192" width="660" height="2" fill="#E3E6F8"/>
+    <text x="40" y="232" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#283593">Total</text>
+    <text x="680" y="232" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="end" fill="#283593">$115.20</text>
+    <text x="40" y="266" font-family="Arial, sans-serif" font-size="30" fill="#5C6BC0">Per person (3)</text>
+    <text x="680" y="266" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="end" fill="#5C6BC0">$38.40</text>
+  </g>
+
+  <g transform="translate(170 1100)">
+    <rect width="740" height="280" rx="28" fill="#FFFFFF" stroke="#D8DDF6" stroke-width="3"/>
+    <text x="40" y="56" font-family="Arial, sans-serif" font-size="28" fill="#7986CB">Apr 1, 1:10 PM</text>
+    <text x="40" y="118" font-family="Arial, sans-serif" font-size="32" fill="#1B1F23">Bill</text>
+    <text x="680" y="118" font-family="Arial, sans-serif" font-size="32" text-anchor="end" fill="#1B1F23">¥4,800</text>
+    <text x="40" y="170" font-family="Arial, sans-serif" font-size="32" fill="#1B1F23">Tip (10%)</text>
+    <text x="680" y="170" font-family="Arial, sans-serif" font-size="32" text-anchor="end" fill="#1B1F23">¥480</text>
+    <rect x="40" y="192" width="660" height="2" fill="#E3E6F8"/>
+    <text x="40" y="232" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#283593">Total</text>
+    <text x="680" y="232" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="end" fill="#283593">¥5,280</text>
+    <text x="40" y="266" font-family="Arial, sans-serif" font-size="30" fill="#5C6BC0">Saved locally for quick reference</text>
+  </g>
+</svg>
